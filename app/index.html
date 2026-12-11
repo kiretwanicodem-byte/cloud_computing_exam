@@ -1,0 +1,100 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+  <title>Home | Lakeside Knowledge &amp; Outreach Network</title>
+  <link rel="stylesheet" href="layout.css" />
+</head>
+<body>
+  <header class="nav-bar">
+    <div class="shell nav-row">
+      <a href="index.html" class="brand-link">
+        <span class="brand-icon">L</span>
+        <span><strong>Lakeside Network</strong><span class="brand-sub">Knowledge &amp; Outreach</span></span>
+      </a>
+      <button id="burger-btn" class="burger" type="button" aria-expanded="false">Menu</button>
+      <nav aria-label="Primary">
+        <ul id="nav-list" class="nav-list">
+          <li><a href="index.html" class="current">Home</a></li>
+          <li><a href="bulletins.html">Bulletins</a></li>
+          <li><a href="catalog.html">Catalog</a></li>
+          <li><a href="network.html">Network</a></li>
+          <li><a href="helpdesk.html" class="nav-pill">Helpdesk</a></li>
+        </ul>
+      </nav>
+    </div>
+  </header>
+
+  <main id="page-home">
+    <section class="hero-zone">
+      <div class="shell hero-cols">
+        <div>
+          <span class="kicker">Lakeside Knowledge &amp; Outreach Network</span>
+          <h1>Empowering Learning Centres with Shared Bulletins, Toolkits &amp; Support</h1>
+          <p>
+            Lakeside Network provides educators, outreach volunteers, and regional partner centres with
+            a centralized cloud portal for verified announcements, curriculum toolkits, and member helpdesk support.
+          </p>
+          <div class="btn-row">
+            <a href="bulletins.html" class="btn btn-amber">View Bulletins</a>
+            <a href="catalog.html" class="btn btn-light">Browse Catalog</a>
+          </div>
+          <span class="ver-tag">Release <strong id="net-ver">v1.0.0</strong> &bull; Build <code id="net-build">2026.12.11-LN01</code></span>
+        </div>
+
+        <aside class="summary-box">
+          <h2>Network Telemetry</h2>
+          <div class="kv"><span>Active Bulletins</span><strong id="cnt-bulletins">4</strong></div>
+          <div class="kv"><span>Catalog Resources</span><strong id="cnt-catalog">4</strong></div>
+          <div class="kv"><span>Cloud Stack</span><strong>S3 + API GW + Lambda + DynamoDB</strong></div>
+          <div class="kv"><span>Region</span><strong>eu-north-1</strong></div>
+        </aside>
+      </div>
+    </section>
+
+    <section class="sec">
+      <div class="shell">
+        <h2>Portal Services</h2>
+        <div class="cards">
+          <article class="tile">
+            <div class="tile-top"><span class="chip">Bulletins</span><span>Live DynamoDB</span></div>
+            <h3>Network Bulletins</h3>
+            <p>Filter education, outreach, and compliance updates or publish new notices directly.</p>
+            <a href="bulletins.html" class="btn btn-light">Open Bulletins &rarr;</a>
+          </article>
+          <article class="tile">
+            <div class="tile-top"><span class="chip">Catalog</span><span>Toolkits</span></div>
+            <h3>Resource Catalog</h3>
+            <p>Search facilitator toolkits, safeguarding policies, and annual impact reports.</p>
+            <a href="catalog.html" class="btn btn-light">Open Catalog &rarr;</a>
+          </article>
+          <article class="tile">
+            <div class="tile-top"><span class="chip">Helpdesk</span><span>Support</span></div>
+            <h3>Member Helpdesk</h3>
+            <p>Submit assistance requests directly to our DynamoDB-backed support desk.</p>
+            <a href="helpdesk.html" class="btn btn-light">Open Helpdesk &rarr;</a>
+          </article>
+        </div>
+      </div>
+    </section>
+
+    <section class="sec sec-alt">
+      <div class="shell">
+        <h2>Latest Bulletins</h2>
+        <div id="home-bulletins" class="cards"></div>
+      </div>
+    </section>
+  </main>
+
+  <footer class="site-foot">
+    <div class="shell foot-flex">
+      <span>&copy; 2026 Lakeside Knowledge &amp; Outreach Network.</span>
+      <span>Version <strong id="foot-ver">v1.0.0</strong> | Build <code id="foot-build">2026.12.11-LN01</code> | <a href="manifest.json">manifest.json</a></span>
+    </div>
+  </footer>
+
+  <script src="config.js"></script>
+  <script src="network.js"></script>
+</body>
+</html>

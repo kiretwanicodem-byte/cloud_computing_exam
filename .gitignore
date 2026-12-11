@@ -1,0 +1,12 @@
+.terraform/
+*.tfstate
+*.tfstate.*
+*.tfvars
+!terraform.tfvars.example
+*.tfplan
+tfplan
+service.zip
+node_modules/
+.DS_Store
+Thumbs.db
+*.log

@@ -1,0 +1,31 @@
+﻿{
+    "UserId": "AROAR5DOKUK6O2MWGZ4GT:541834b8-5041-703e-0a75-956fd6b2c5db",
+    "Account": "131227886268",
+    "Arn": "arn:aws:sts::131227886268:assumed-role/AccountFullAccessRole/541834b8-5041-703e-0a75-956fd6b2c5db"
+}
+2026-12-11 13:56:45       3742 bulletins.html
+2026-12-11 13:56:45       2969 catalog.html
+2026-12-11 13:56:45        100 config.js
+2026-12-11 13:56:45       3174 helpdesk.html
+2026-12-11 13:56:48       4320 index.html
+2026-12-11 13:56:45       6370 layout.css
+2026-12-11 13:56:51        176 manifest.json
+2026-12-11 13:56:45       3111 network.html
+2026-12-11 13:56:45      13296 network.js
+2026-12-11 13:56:45        599 notfound.html
+{
+    "TableNames": [
+        "crestview-hub-prod-notices",
+        "crestview-hub-prod-tickets",
+        "horizon-portal-prod-announcements",
+        "horizon-portal-prod-inquiries",
+        "lakeside-net-prod-bulletins",
+        "lakeside-net-prod-requests"
+    ]
+}
+[
+    "lakeside-net-prod-service",
+    "nodejs22.x",
+    "service.handler",
+    "2026-12-11T10:55:28.817+0000"
+]

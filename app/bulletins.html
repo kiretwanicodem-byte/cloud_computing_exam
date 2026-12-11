@@ -1,0 +1,94 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+  <title>Bulletins | Lakeside Knowledge &amp; Outreach Network</title>
+  <link rel="stylesheet" href="layout.css" />
+</head>
+<body>
+  <header class="nav-bar">
+    <div class="shell nav-row">
+      <a href="index.html" class="brand-link">
+        <span class="brand-icon">L</span>
+        <span><strong>Lakeside Network</strong><span class="brand-sub">Knowledge &amp; Outreach</span></span>
+      </a>
+      <button id="burger-btn" class="burger" type="button" aria-expanded="false">Menu</button>
+      <nav aria-label="Primary">
+        <ul id="nav-list" class="nav-list">
+          <li><a href="index.html">Home</a></li>
+          <li><a href="bulletins.html" class="current">Bulletins</a></li>
+          <li><a href="catalog.html">Catalog</a></li>
+          <li><a href="network.html">Network</a></li>
+          <li><a href="helpdesk.html" class="nav-pill">Helpdesk</a></li>
+        </ul>
+      </nav>
+    </div>
+  </header>
+
+  <main id="page-bulletins">
+    <section class="band-head">
+      <div class="shell">
+        <span class="kicker">Updates</span>
+        <h1>Network Bulletins</h1>
+        <p>Filter announcements by topic, search keywords, or publish a new bulletin to DynamoDB.</p>
+      </div>
+    </section>
+
+    <section class="sec">
+      <div class="shell">
+        <div class="controls">
+          <div class="tabs">
+            <button type="button" class="tab-btn active" data-topic="all">All</button>
+            <button type="button" class="tab-btn" data-topic="education">Education</button>
+            <button type="button" class="tab-btn" data-topic="outreach">Outreach</button>
+            <button type="button" class="tab-btn" data-topic="compliance">Compliance</button>
+          </div>
+          <input type="search" id="bulletin-search" class="input-search" placeholder="Search bulletins..." />
+        </div>
+        <div id="bulletins-grid" class="cards"></div>
+        <p id="bulletins-empty" hidden>No bulletins match your search.</p>
+      </div>
+    </section>
+
+    <section class="sec sec-alt">
+      <div class="shell split">
+        <div>
+          <h2>Publish New Bulletin</h2>
+          <p>Coordinators can post updates directly to the Lakeside DynamoDB table.</p>
+        </div>
+        <form id="bulletin-form" class="form-panel" novalidate>
+          <div class="row">
+            <label for="b-subject">Subject</label>
+            <input id="b-subject" type="text" required placeholder="e.g. January Facilitator Briefing" />
+          </div>
+          <div class="row">
+            <label for="b-topic">Topic</label>
+            <select id="b-topic">
+              <option value="education">Education</option>
+              <option value="outreach">Outreach</option>
+              <option value="compliance">Compliance</option>
+            </select>
+          </div>
+          <div class="row">
+            <label for="b-content">Content</label>
+            <textarea id="b-content" rows="3" required placeholder="Enter bulletin details (10+ characters)..."></textarea>
+          </div>
+          <button type="submit" class="btn btn-amber">Publish Bulletin</button>
+          <p id="bulletin-msg" class="note" role="status"></p>
+        </form>
+      </div>
+    </section>
+  </main>
+
+  <footer class="site-foot">
+    <div class="shell foot-flex">
+      <span>&copy; 2026 Lakeside Knowledge &amp; Outreach Network.</span>
+      <span>Version <strong id="foot-ver">v1.0.0</strong> | Build <code id="foot-build">2026.12.11-LN01</code></span>
+    </div>
+  </footer>
+
+  <script src="config.js"></script>
+  <script src="network.js"></script>
+</body>
+</html>

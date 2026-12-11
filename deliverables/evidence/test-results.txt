@@ -1,0 +1,16 @@
+﻿✔ queryBulletins filters by topic and search term (1.5132ms)
+✔ queryCatalog filters by kind and search term (0.3016ms)
+✔ validateHelpdeskRequest checks sender, email, and details (0.3035ms)
+✔ manifest.json and all HTML pages are valid (0.9684ms)
+✔ GET /v1/ping returns healthy (3.0428ms)
+✔ GET /v1/bulletins seeds initial bulletins when empty (13.299ms)
+✔ POST /v1/bulletins validates and stores bulletin (0.7051ms)
+✔ POST /v1/requests validates and stores helpdesk request (0.3249ms)
+ℹ tests 8
+ℹ suites 0
+ℹ pass 8
+ℹ fail 0
+ℹ cancelled 0
+ℹ skipped 0
+ℹ todo 0
+ℹ duration_ms 191.8701

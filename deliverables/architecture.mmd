@@ -1,0 +1,13 @@
+flowchart LR
+    Dev["Kiretwa Nicodem\n(Git, Node.js, Terraform)"] -->|"git push / PR"| Repo["GitHub\nkiretwanicodem-byte/cloud_computing_exam"]
+    Repo -->|"ci_checks.yml"| CI["CI Checks\nnode --test & terraform validate"]
+    Repo -->|"cd_deploy.yml (main)"| CD["CD Deploy\nOIDC AssumeRole -> aws s3 sync"]
+    Dev -->|"terraform apply"| AWS
+    CD -->|"AssumeRoleWithWebIdentity"| Role["IAM OIDC Role\nlakeside-net-prod-cd-role"]
+    subgraph AWS["AWS eu-north-1"]
+        Role --> S3["Amazon S3\nlakeside-net-prod-1c5a83a5"]
+        APIGW["API Gateway\nxlxizlkuf4"] --> Lambda["AWS Lambda\nlakeside-net-prod-service"]
+        Lambda --> DDB["Amazon DynamoDB\nbulletins & requests"]
+    end
+    Users["Network Members"] -->|"HTTP"| S3
+    Users -->|"HTTPS /v1/*"| APIGW

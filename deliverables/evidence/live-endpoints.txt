@@ -1,0 +1,10 @@
+﻿{
+  "name": "Lakeside Knowledge & Outreach Network",
+  "version": "1.0.0",
+  "build": "2026.12.11-LN01",
+  "environment": "production",
+  "timestamp": "2026-12-11T13:55:00Z"
+}
+
+{"status":"healthy","network":"lakeside-net","ts":"2026-12-11T10:56:57.091Z"}
+{"items":[{"bulletinId":"blt-4","subject":"Lakeside Serverless Platform Live on AWS","topic":"outreach","postedOn":"2026-12-11","content":"Automated CI/CD via GitHub Actions OIDC now deploys Lakeside Network updates to Amazon S3 and DynamoDB."},{"bulletinId":"blt-3","subject":"Curriculum Toolkit v2026.4 Released","topic":"education","postedOn":"2026-12-10","content":"Updated facilitator guides and lab worksheets are now available in the Resource Catalog."},{"bulletinId":"blt-1","subject":"December Digital Outreach Literacy Camp","topic":"outreach","postedOn":"2026-12-09","content":"Volunteers will host community workshops on cloud tools, email hygiene, and open educational resources."},{"bulletinId":"blt-2","subject":"Annual Network Compliance & Data Policy","topic":"compliance","postedOn":"2026-12-06","content":"All partner learning centres must review the 2026 member privacy and asset stewardship charter."}]}

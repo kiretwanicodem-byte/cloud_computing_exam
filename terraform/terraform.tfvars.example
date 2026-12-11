@@ -1,0 +1,6 @@
+region               = "eu-north-1"
+app_slug             = "lakeside-net"
+env                  = "prod"
+github_repository    = "kiretwanicodem-byte/cloud_computing_exam"
+branch               = "main"
+create_oidc_provider = true
